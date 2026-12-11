@@ -15,14 +15,14 @@
 
 | Field | Details |
 |---|---|
-| Student Name | [Your Full Name] |
-| Roll Number | [Your Roll Number] |
+| Student Name | Gavya Sharma |
+| Roll Number | 2620983028|
 | Programme | MBA Healthcare Management |
 | Institution | Chitkara Business School, Chitkara University |
 | Course | Prompt Engineering, AI & ML |
 | Project | SmartOPD AI |
 | Academic Year | 2026–2027 |
-| Faculty Mentor | [Faculty Name] |
+| Faculty Mentor |Lavanya Srivastav |
 
 ---
 
