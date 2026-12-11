@@ -468,17 +468,15 @@ Include specific report titles, publication years and access dates in the final 
 
 ## 👩‍💻 22. Author and Contact Details
 
-**Author:** [Your Full Name]
+**Author:** Gavya Sharma
 
 **Programme:** MBA Healthcare Management
 
 **Institution:** Chitkara Business School, Chitkara University
 
-**GitHub:** [Your GitHub Profile]
+**GitHub:** https://github.com/gavyasharma
 
-**LinkedIn:** [Your LinkedIn Profile]
-
-**Email:** [Your Professional Email]
+ **Email:** gavyasharma23@gmail.com
 
 ---
 
